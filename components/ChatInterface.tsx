@@ -20,7 +20,7 @@ export default function ChatInterface({ welcomeMessage }: ChatInterfaceProps) {
   ]);
   const [settings] = useState<ChatSettings>({
     temperature: 1,
-    model: process.env.NEXT_PUBLIC_MODEL || "gemini-2.0-flash-lite",
+    model: process.env.NEXT_PUBLIC_MODEL || "gemini-2.5-flash-lite",
     systemInstructions: systemPrompt,
   });
 
